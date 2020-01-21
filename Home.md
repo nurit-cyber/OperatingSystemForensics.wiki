@@ -9,7 +9,10 @@ The SID can be found by the following
     CMD: whoami /user
     WMIC: wmic useraccount get,sid
     WMIC + Username: wmic useraccount where name="USER" get sid
-
+### Windows Artifacts - Recycle Bin
+Windows 98: DRIVE:\RECYCLED  
+Windows 2k, XP, NT: DRIVE:\RECYCLER  
+Windows Vista, 7+: DRIVE:\$RECYCLE.BIN  
 ## Forensic Analysis of Cut, Copy, Paste Operations
 USE UTC  
 **M**odified  
