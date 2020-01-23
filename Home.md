@@ -63,6 +63,23 @@ File signatures:
 #### Forensic Significance
 Prefetch files contain the following:  
 \- File paths for files/folders accessed during the first 10 seconds of application was run  
-\- Number of times application was run with time stamps
-\- Last time application was run
-\- Media information for volumes accessed (volume serial # and creation date)
+\- Number of times application was run with time stamps  
+\- Last time application was run  
+\- Media information for volumes accessed (volume serial # and creation date). This means that even if it was a USB, it will track the serial number of the USB drive.   
+
+Windows 8+ will only track the time stamps for the last 8 times. 
+#### Investigations with Prefetch
+Creation date: first time it was run  
+Modification time: the last time the application was run (Last 8 time stamps recorded from Windows 8+)  
+
+Only can be deleted if they are factory reset, manually deleted (system privileges), or if 1024 applications after the last time that the original application could be run.  
+Most likely in order to achieve the last one, a script would need to be run.  
+#### Prefetch Format
+#### Disable Prefetch
+\- HKLM\SYSTEM\CurrentControlSet\Control\SessionManager\Memory Management\PrefetchParameters  
+EnablePrefetcher  
+\- 0 = Disabled  
+\- 1 = Application launch prefetching enabled  
+\- 2 = Boot prefetching enabled  
+\- 3 = Application launch and boot enabled  
+3 by default  
