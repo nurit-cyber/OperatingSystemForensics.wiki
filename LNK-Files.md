@@ -25,3 +25,11 @@ Normally the shortcuts and the data will not clear or delete the files, even if 
 
 The LNK file records if the file has been moved between multiple devices by comparing the MAC addresses of where the file was executed on.   
 
+### Forensic Significance
+\- target path, size, timestamps  
+\- MAC address & Computer Name  
+\- Birth VolumeID  
+\- Volume SN, Drive Type, current VolumeID  
+
+### Forensics w/ LNK files
+\- shortcut will not get updated unless it is used 
