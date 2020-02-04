@@ -25,6 +25,13 @@ A single application, depending on how you use the application can have two uniq
 
 Custom tools need to be able to view these files, and some might not be able to be identified.
 
-AppID: they are based on the process name or can be specified by the application, and different command arguments for the same applications may result in different AppID's. They are also the same across multiple systems.
+_AppID_: they are based on the process name or can be specified by the application, and different command arguments for the same applications may result in different AppID's. They are also the same across multiple systems.
 
-**DISCLAIMER: SOMETIMES ACTIONS ON THE COMPUTER TAKE A WHILE TO APPEAR IN THE COMPUTER LOGS. SYNC v2.2 WILL FLUSH ITEMS/ACTIONS IN MEMORIES TO THE DISK, OR YOU CAN COLD BOOT OR REBOOT THE MACHINE**
+    **DISCLAIMER**: 
+    SOMETIMES ACTIONS ON THE COMPUTER TAKE A WHILE TO APPEAR IN THE COMPUTER LOGS. 
+    SYNC v2.2 WILL FLUSH ITEMS/ACTIONS IN MEMORIES TO THE DISK, OR YOU CAN COLD BOOT OR REBOOT THE MACHINE
+
+### Files
+Automatic Destination File
+There are two different structures, so two different parsers are needed to read the files. 
+Custom Destination File = LNK files
