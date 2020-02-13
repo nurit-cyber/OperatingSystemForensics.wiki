@@ -40,3 +40,10 @@ Command line interaction with a file will present different changes than from th
 
 This creates a new file titled hello with the body being "hello"
 
+## Tips and Tricks
+### Tools
+Tools from Eric Zimmerman always need to be unzipped by 1zip or else the files may be corrupted.  
+
+It is possible to run a tool on a main machine against files in the VM.  
+
+1. Open FTK Image to mount 
