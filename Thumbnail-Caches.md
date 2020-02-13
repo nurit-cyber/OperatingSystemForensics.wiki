@@ -23,6 +23,10 @@ Only the images that are shown on the screen will be cached, which will prove wh
 
 ### Fixing the Windows.edb Search Database
 It is always running and cannot copy it (if forced copy, it could possibly corrupt the file and/or be incomplete)
-esentutl.exe assists with that
+esentutl.exe assists with that. 
 
     esentutl.exe /p Windows.edb
+
+In order to run the command, load the active drive into RawData or FTK Imager and copy the .edb file into the active drive. Run the command with admin privileges in CMD, and the user should be able to review the thumbcache files again, and then select **CTRL + M**. 
+
+Select the fixed .edb file, and certain thumbcaches should reveal the source path.  
