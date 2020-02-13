@@ -38,3 +38,8 @@ EnablePrefetcher
 \- 2 = Boot prefetching enabled  
 \- 3 = Application launch and boot enabled  
 3 by default  
+
+### Using PECmd
+\-f: file  
+\-d: directory  
+\-k [word]: searches for that **key** word  
