@@ -41,9 +41,13 @@ If it is Win ME, the hives are User.dat, System.dat, and Classes.dat
 ![image](https://user-images.githubusercontent.com/54545478/75289615-ab88f780-57ec-11ea-8e60-adbd3e37038a.png)  
 
 #### Registry Hive Hex View
-Only tracks the time when something is modified inside of it but not what was modified or value what was updated.  
+Only tracks the time when something is modified inside of it but not what was modified or value what was updated (times are not tracked by regedit).  
 
 ![image](https://user-images.githubusercontent.com/54545478/75290077-a4161e00-57ed-11ea-862e-96a03d1d542e.png)  
+
+## CMD commands
+
+    net user 
 
 ## Stuff
 ELAM tool that prevents malware.  
