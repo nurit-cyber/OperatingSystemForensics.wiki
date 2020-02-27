@@ -83,6 +83,9 @@ FTK --> File > Protected Files > Password Recovery
 \- you have to recover UsrClass.dat manually  
 Binary SID    
     
-    S - 1 byte   - 1 byte    - BIG DWORD    - BIG DWORD    - LIT DWORD
+    S -  1 byte  -   1 byte  -   BIG DWORD  -   BIG DWORD  -  LIT DWORD
     S - Revision - Authority - SubAuthority - SubAuthority - SubAuthority
-    S -     1    - 5 (from 0)-      21      -   385255830  -  3372572413
+    S -     1    - 5(from 0) -      21      -   385255830  -  3372572413
+
+## Errors
+Dirty Hive Detected - No: No recent actions; Yes: load the transactions
