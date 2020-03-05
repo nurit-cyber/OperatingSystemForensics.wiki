@@ -46,7 +46,8 @@ Only tracks the time when something is modified inside of it but not what was mo
 
 ![image](https://user-images.githubusercontent.com/54545478/75290077-a4161e00-57ed-11ea-862e-96a03d1d542e.png)  
 
-### SAM
+### HKLM
+#### SAM
 _F Value Local_: timestamps 
 ![image](https://user-images.githubusercontent.com/54545478/75486137-fc7a2680-5979-11ea-8cf2-a8bd8fa461f1.png)
 _F Value Microsoft_: Does not cache logon stamps
@@ -56,9 +57,22 @@ Users are stored under their user/relative ID written in hex.
 ![image](https://user-images.githubusercontent.com/54545478/75484863-94c2dc00-5977-11ea-92f9-e04059d0a3a5.png)   
 Log-ons are cached on the machine, and depending how the network and domain is set up, people can log into based on the Cached LogonInfo, which this is also what is used for push through authentication or Single-Sign-On (SSO).  
 
-### SECURITY
+#### SECURITY
 _Machine Name/SID_: Domain ID for local device (local domain)
 _Domain Name/SID_: Domain ID for the network domain (domain domain) (Is not filled if there is no network domain).
+
+#### SYSTEM
+CurrentControlSet: volatile, virtual key which is mapped to one of the many control sets (ControlSet001, ControlSet002,..) and active control can be found at **HKEY_LOCAL_MACHINE\SYSTEM\Select** > Current
+
+\- OS details  
+\- Service Packs  
+\- Computer Name (**HKLM\SYSTEM\CurrentControlSet\Control\ComputerName**)  
+\- Last Shut Down Time_ in XP & 7 (**HKLM\SYSTEM\CurrentControlSet\Control\Windows** > ShutdownTime)  
+\- Time Zone Information (**HKLM\SYSTEM\CurrentControlSet\Control\TimeZoneInformation**): TimeZoneKeyName, DaylightBias, Bias, ActiveTimeBias  
+
+If installation date is after last shutdown time is because the install time recalls the last upgrade, and in Windows 8+ will show a date that is in the future and after the Windows was last shut down, and the value. 
+
+How to find the **actual** install time: SAM>Domains>Account>F Value in Offset 08 to 0F and select the date interpreter and select between 32 bit and 64 bit
 
 ## CMD commands
 Information about users
@@ -76,7 +90,7 @@ Dump registry hives (run CMD as admin)
 
 \- FTK 
 
-## Stuff
+## Calculation
 ELAM tool that prevents malware.  
 FTK --> File > Protected Files > Password Recovery  
 \- gets all of the users  
@@ -89,3 +103,4 @@ Binary SID
 
 ## Errors
 Dirty Hive Detected - No: No recent actions; Yes: load the transactions
+## 
