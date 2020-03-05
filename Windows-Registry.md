@@ -1,3 +1,6 @@
+# TABLE OF CONTENTS
+[Introduction to Windows Registry](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry/_edit#introduction-to-windows-registry)  
+
 ## Introduction to Windows Registry 
 _Windows Registry_: a central repository/database for system and program settings. Every action is stored in the registry.  
 
@@ -64,16 +67,68 @@ _Domain Name/SID_: Domain ID for the network domain (domain domain) (Is not fill
 #### SYSTEM
 CurrentControlSet: volatile, virtual key which is mapped to one of the many control sets (ControlSet001, ControlSet002,..) and active control can be found at **HKEY_LOCAL_MACHINE\SYSTEM\Select** > Current
 
-\- OS details  
-\- Service Packs  
-\- Computer Name (**HKLM\SYSTEM\CurrentControlSet\Control\ComputerName**)  
-\- Last Shut Down Time_ in XP & 7 (**HKLM\SYSTEM\CurrentControlSet\Control\Windows** > ShutdownTime)  
-\- Time Zone Information (**HKLM\SYSTEM\CurrentControlSet\Control\TimeZoneInformation**): TimeZoneKeyName, DaylightBias, Bias, ActiveTimeBias  
-
+##### OS details  
+##### Service Packs  
+##### Computer Name
+(**HKLM\SYSTEM\CurrentControlSet[#]\Control\ComputerName**)  
+##### Last Shut Down Time
+XP & 7 
+(**HKLM\SYSTEM\CurrentControlSet[#]\Control\Windows** > ShutdownTime)  
 If installation date is after last shutdown time is because the install time recalls the last upgrade, and in Windows 8+ will show a date that is in the future and after the Windows was last shut down, and the value. 
 
 How to find the **actual** install time: SAM>Domains>Account>F Value in Offset 08 to 0F and select the date interpreter and select between 32 bit and 64 bit
+##### Time Zone Information 
+**HKLM\SYSTEM\CurrentControlSet[#]\Control\TimeZoneInformation**
+\- TimeZoneKeyName  
+\- DaylightBias  
+\- Bias  
+\- ActiveTimeBias  
 
+If in TimeZoneInformation Bias and ActiveTimeBias match, then there is no Daylight Savings. If the Bias or ActiveTimeBias is positive it is UTC - 
+
+    BIAS + DAYLIGHTBIAS = ACTIVETIMEBIAS == NO DAYLIGHTSAVINGS
+    300 + -60 = 240 == NO DAYLIGHTSAVINGS
+    300 + -60 != 300 == DAYLIGHTSAVINGS
+
+UTC Conversion
+
+    UTC - (ACTIVETIMEBIAS / [DAYLIGHTBIAS SIGN +] 60)
+    UTC + (ACTIVETIMEBIAS / [DAYLIGHTBIAS SIGN -] 60)
+##### Services 
+**HKLM\SYSTEM\CurrentControlSet[#]\services**  
+
+    Startup Type Codes (Start DWORD)
+    00 - Boot
+    01 - System
+    02 - Automatic
+    03 - Manual
+    04 - Disabled
+
+##### Mounted Devices 
+**HKLM\SYSTEM\MountedDevices** & **HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2**  
+
+This should say that which drive is attached to what volume once accessing the files listed. 
+
+##### Network Shared Drives.
+\- MountPoints: Stores Autorun setting for inserted devices  
+\CPC\Volume: stores currently detected disks and volume information   
+
+For system wide installed printers are stored in HKLM\SYSTEM, but per user installed printers are located in HKCU\Software\Microsoft\Windows & HKCU\Printers\Settings in USER.dat   
+
+**HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\MapNetworkDriveMRU**  
+This is per file Check into the user account to see if that specific user mounted the account. It is mapped to a user's file, so they need to go into each User.dat to see who has what mapped where.  
+
+##### Last Accessed Time
+VISTA & 7: Off by default  
+Stored in HKLM\SYSTEM\CurrentControlSet[#]\Control\FileSystem > NTFSDisableLastAccessUpdat 
+
+#### SOFTWARE
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run 
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce  
+HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run  
+HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce  
+
+To see all of the programs that are booting at startup: AUTORUNS.exe  
 ## CMD commands
 Information about users
 
@@ -102,5 +157,32 @@ Binary SID
     S -     1    - 5(from 0) -      21      -   385255830  -  3372572413
 
 ## Errors
-Dirty Hive Detected - No: No recent actions; Yes: load the transactions
-## 
+Dirty Hive Detected - No: No recent actions; Yes: load the transactions  
+## Reg Ripper
+
+    rip -r system-hve -p timezone
+## USB
+HKLM\SYSTEM\CurrentControlSet[#]\Enum\USBSTOR stores all USB drives inserted  
+
+Subkey: Disk&Ven_###&Prod_###&Rev_###  
+
+Device ID/Serial found and if no serial, Windows assigns an ID
+
+## MRU Lists
+HKLM\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU  
+
+Windows + R (run dialogue) is stored in MRU lists. Even shows how the commands were added (regedit, mspaint, etc.). If the same entry is accessed again, the entries will be listed like they were the most recent (not sorted by name or alphabetical order, but on most recently run).   
+
+HKLM\Software\Microsoft\Internet Explorer\TypedURLs  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\TypedPath  
+
+Typed URLs & paths are stored from any Microsoft based web-browser (IE & Edge)  
+
+HKLM\Software\Microsoft\Windows\Currentversion\Explorer\ComDlg32\OpenSaveMRU  
+
+Common dialogues: actions performed inside of an application (any application) inside their dialogue box  
+
+Everything is stored in the MRU inside of the dialogue boxes. 
+
+Reflections on Trusting Trust
