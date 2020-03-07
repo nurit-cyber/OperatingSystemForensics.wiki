@@ -1,7 +1,10 @@
 # TABLE OF CONTENTS
 [Introduction to Windows Registry](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#introduction-to-windows-registry)  
-[Registry Hives](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hives)
-[Registry Hive Locations](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hive-locations)
+[Registry Hives](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hives)  
+[Registry Hive Locations](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hive-locations)  
+[Registry Hive Hex View](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hive-hex-view)  
+[HKLM](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#HKLM)  
+[MRU Lists](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#MRU-lists)  
 
 ## Introduction to Windows Registry 
 _Windows Registry_: a central repository/database for system and program settings. Every action is stored in the registry.  
