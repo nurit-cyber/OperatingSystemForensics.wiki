@@ -40,6 +40,15 @@ Command line interaction with a file will present different changes than from th
 
 This creates a new file titled hello with the body being "hello"
 
+## Windows Table of Contents
+
+[Windows Jump Lists Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Jump-Lists)  
+[Windows LNK Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/LNK-Files)  
+[Windows Prefetch Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Prefetch-&-Superfetch)  
+[Windows Recycle Bin Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Recycle-Bin)  
+[Windows Thumbnail Caches Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Thumbnail-Caches)  
+[Windows Registry Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry-Basics)  
+
 ## Tips and Tricks
 ### Tools
 Tools from Eric Zimmerman always need to be unzipped by 1zip or else the files may be corrupted.  
