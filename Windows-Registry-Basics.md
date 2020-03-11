@@ -3,6 +3,7 @@
 [Registry Hives](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hives)  
 [Registry Hive Locations](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hive-locations)  
 [Registry Hive Hex View](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry#registry-hive-hex-view)  
+[Different Registry Hives](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Hives)
 
 ## Introduction to Windows Registry 
 _Windows Registry_: a central repository/database for system and program settings. Every action is stored in the registry.  
