@@ -1,7 +1,7 @@
 # Table of Contents
-[UserAssist](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#userassist)
-[AppCompatCache](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#AppCompatCache)
-[AmCache](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#amcache)
+\- [UserAssist](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#userassist)   
+\- [AppCompatCache](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#AppCompatCache)  
+\- [AmCache](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Program-Execution-Traces-in-Registry#amcache)  
 
 ## UserAssist
 Location: _HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\[GUID]\Count_
