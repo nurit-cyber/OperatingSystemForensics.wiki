@@ -31,7 +31,7 @@ GUI interface that can create, edit, and delete scheduled tasks. To test the tas
 
 Location:  
 \- Windows NT, 2K, XP: **Windows\System32\config** as .EVT files (changed because there is no way of double checking the integrity of the files easily)  
-\- Vista+: **Windows\System32\winevt\Logs\** as .EVTX files  
+\- Vista+: **Windows\System32\winevt\Logs** as .EVTX files  
 
 The default types for Windows Event Logs are System, Security, and Application. 
 
