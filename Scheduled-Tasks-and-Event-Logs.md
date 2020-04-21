@@ -3,7 +3,7 @@
 
 
 ## Scheduled Tasks
-Location: **System32\Tasks\** as XML files.
+Location: **System32\Tasks\\** as XML files.
 
 The files list the commands that were executed and at what scheduled time (e.g. "logontrigger") and when it was created and more information. 
 
