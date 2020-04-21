@@ -75,3 +75,5 @@ These files are important because almost every action in windows are logged from
 Logon and logoff times are especially important along with security token assignments
 
 https://blogs.jpcert.or.jp/en/2017/12/research-report-released-detecting-lateral-movement-through-tracking-event-logs-version-2.html
+
+###### Images thanks to Professor Ali from Champlain College
