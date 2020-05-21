@@ -1,4 +1,19 @@
-## Intro to Operating System Forensics
+## Windows Table of Contents
+
+[Windows Jump Lists Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Jump-Lists)  
+[Windows LNK Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/LNK-Files)  
+[Windows Prefetch Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Prefetch-&-Superfetch)  
+[Windows Recycle Bin Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Recycle-Bin)  
+[Windows Registry Hive Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Registry-Hives)  
+[Windows Registry Basics Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry-Basics)  
+[Windows Scheduled Tasks and Event Logs Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Scheduled-Tasks-and-Event-Logs)  
+[Windows Shell Bags Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Shell-Bags-%5BIn-Progress%5D)  
+[Windows Thumbnail Caches Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Thumbnail-Caches)  
+[Windows USB Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/USB-Artifacts)  
+[Windows Volume Shadow Copy Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Volume-Shadow-Copy)   
+[Windows Search Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Search-Artifacts-%5Bin-progress%5D)
+
+## Intro to Windows Operating System Forensics
 #### Windows Domain 
 Domains consist of three general types of computers: DC, Member Servers, Client Computers  
 #### User Accounts
@@ -39,15 +54,6 @@ Command line interaction with a file will present different changes than from th
     echo hello > hello
 
 This creates a new file titled hello with the body being "hello"
-
-## Windows Table of Contents
-
-[Windows Jump Lists Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Jump-Lists)  
-[Windows LNK Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/LNK-Files)  
-[Windows Prefetch Files Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Prefetch-&-Superfetch)  
-[Windows Recycle Bin Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Recycle-Bin)  
-[Windows Thumbnail Caches Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Thumbnail-Caches)  
-[Windows Registry Artifacts](https://github.com/nurit-cyber/OperatingSystemForensics/wiki/Windows-Registry-Basics)  
 
 ## Tips and Tricks
 ### Tools
